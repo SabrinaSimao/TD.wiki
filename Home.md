@@ -5,12 +5,16 @@ Alexandre Young (Yiaaann), Sabrina Simão (SabrinaSimao), Paulo Tozzo (Formulos)
 
 ###Visão Geral:
 
-Um jogo estilo Tower Defense, onde se protege uma sessão geral da tela de uma invasão de inimigos por meio da construção de estruturas (Towers) limitadas por um recurso limitado
+  Um jogo estilo Tower Defense, onde se protege uma sessão geral da tela de uma invasão de inimigos por meio da construção de estruturas (Towers) limitadas por um recurso limitado
 
 ###Estrutura:
 
-O jogo é apresentado como um mapa particionado em tiles, cada tile pode conter um monstro ou torre.
-O objetivo principal é proteger o Castelo central da invasão de monstros, o Castelo tem uma vida fixa, sendo que o jogador perde o jogo quando a vida do castelo chega a zero
-Cada monstro percorre o mapa a caminho do castelo, procurando invadí-lo, causando dano ao mesmo. Eles tem uma vida fixa e levam dano quando atacados pelas Torres. Monstros causam dano ao castelo quando atingem ele, sendo o dano dependende do tipo específico do monstro atacante
-Torres são criados pelo jogador usando Ouro (recurso limitado) em tiles específicas do mapa, elas tem a função de atacar os monstros dentro de seu alcance para proteger o Castelo central
-O Ouro necessário para construir as torres é obtido por monstro derrotado, com cada espécie de monstro fornecendo uma quantidade diferente de ouro.
+  O jogo é apresentado como um mapa particionado em tiles, cada tile pode conter um monstro ou torre.
+
+  O objetivo principal é proteger o Castelo central da invasão de monstros, o Castelo tem uma vida fixa, sendo que o jogador perde o jogo quando a vida do castelo chega a zero
+
+  Cada monstro percorre o mapa a caminho do castelo, procurando invadí-lo, causando dano ao mesmo. Eles tem uma vida fixa e levam dano quando atacados pelas Torres. Monstros causam dano ao castelo quando atingem ele, sendo o dano dependende do tipo específico do monstro atacante
+
+  Torres são criados pelo jogador usando Ouro (recurso limitado) em tiles específicas do mapa, elas tem a função de atacar os monstros dentro de seu alcance para proteger o Castelo central
+
+  O Ouro necessário para construir as torres é obtido por monstro derrotado, com cada espécie de monstro fornecendo uma quantidade diferente de ouro.
