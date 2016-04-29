@@ -19,7 +19,7 @@ Alexandre Young (Yiaaann), Sabrina Simão (SabrinaSimao), Paulo Tozzo (Formulos)
 
   O Ouro necessário para construir as torres é obtido por monstro derrotado, com cada espécie de monstro fornecendo uma quantidade diferente de ouro.
 
-#Fluxo de Jogo
+###Fluxo de Jogo
 
   O jogador, vendo o mapa, controla seus recursos disponíveis para eficientemente posicionar torres e proteger seu Castelo. Tentando sobreviver pelo maior tempo possível
 
