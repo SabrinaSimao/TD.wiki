@@ -18,3 +18,13 @@ Alexandre Young (Yiaaann), Sabrina Simão (SabrinaSimao), Paulo Tozzo (Formulos)
   Torres são criados pelo jogador usando Ouro (recurso limitado) em tiles específicas do mapa, elas tem a função de atacar os monstros dentro de seu alcance para proteger o Castelo central
 
   O Ouro necessário para construir as torres é obtido por monstro derrotado, com cada espécie de monstro fornecendo uma quantidade diferente de ouro.
+
+#Fluxo de Jogo
+
+  O jogador, vendo o mapa, controla seus recursos disponíveis para eficientemente posicionar torres e proteger seu Castelo. Tentando sobreviver pelo maior tempo possível
+
+  O input do jogo é feito por meio do mouse, clicando nas casas que se deseja construir a Torre, apenas casas vazias podem ser usadas para posicionar torres
+
+  A geração dos monstros é separada em "Waves" que podem ser geradas proceduralmente ou seguindo uma lista fixa, entre cada Wave o jogador tem um tempo de descanso para posicionar as Torres que deseja
+
+  Quando a vida do Castelo chega a zero o jogador perde o jogo
