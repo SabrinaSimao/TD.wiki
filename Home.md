@@ -1,13 +1,13 @@
-### # Projeto final de Design de Software
+#Projeto final de Design de Software
 Alexandre Young (Yiaaann), Sabrina Simão (SabrinaSimao), Paulo Tozzo (Formulos) e Lucas Chen (chends888)
 
-##  Projeto: Tower Defense
+##Projeto: Tower Defense
 
-# Visão Geral:
+###Visão Geral:
 
 Um jogo estilo Tower Defense, onde se protege uma sessão geral da tela de uma invasão de inimigos por meio da construção de estruturas (Towers) limitadas por um recurso limitado
 
-#Estrutura:
+###Estrutura:
 
 O jogo é apresentado como um mapa particionado em tiles, cada tile pode conter um monstro ou torre.
 O objetivo principal é proteger o Castelo central da invasão de monstros, o Castelo tem uma vida fixa, sendo que o jogador perde o jogo quando a vida do castelo chega a zero
