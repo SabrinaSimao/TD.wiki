@@ -28,3 +28,7 @@ Alexandre Young (Yiaaann), Sabrina Simão (SabrinaSimao), Paulo Tozzo (Formulos)
   A geração dos monstros é separada em "Waves" que podem ser geradas proceduralmente ou seguindo uma lista fixa, entre cada Wave o jogador tem um tempo de descanso para posicionar as Torres que deseja
 
   Quando a vida do Castelo chega a zero o jogador perde o jogo
+
+###Como Jogar
+
+ A interface de usuário é separada no mapa central e em um menu lateral, com o menu lateral é possível selecionar as torres a serem construídas, clicar no mapa com uma torre selecionada vai poscionar uma torre na casa, assumindo que você tenha o gold necessário para construí-la
